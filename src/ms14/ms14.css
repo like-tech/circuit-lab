@@ -1,0 +1,163 @@
+.ms14-shell {
+  padding-bottom: 24px;
+}
+
+.ms14-toolbar {
+  margin-bottom: 16px;
+}
+
+.readonly-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 3px 9px;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  border-radius: 999px;
+  color: #fde68a;
+  background: rgba(251, 191, 36, 0.08);
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+}
+
+.ms14-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 16px;
+  align-items: start;
+}
+
+.ms14-main,
+.ms14-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.ms14-viewer-panel {
+  overflow: hidden;
+}
+
+.ms14-viewer {
+  position: relative;
+  height: clamp(380px, 60vh, 660px);
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.15);
+  border-radius: 13px;
+  background: #071224;
+  box-shadow: inset 0 0 40px rgba(2, 6, 23, 0.35);
+  touch-action: none;
+  cursor: grab;
+}
+
+.ms14-viewer:active {
+  cursor: grabbing;
+}
+
+.ms14-viewer-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  cursor: default;
+}
+
+.ms14-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+}
+
+.ms14-empty-title {
+  color: #e2e8f0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ms14-empty-hint {
+  margin-top: 7px;
+  color: var(--faint);
+  font-size: 11px;
+}
+
+.ms14-viewer-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--faint);
+  background: rgba(5, 13, 27, 0.78);
+  font-size: 10px;
+  pointer-events: none;
+}
+
+.ms14-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ms14-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+  padding-bottom: 6px;
+}
+
+.ms14-summary > div:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.ms14-summary span {
+  color: var(--faint);
+  font-size: 10.5px;
+}
+
+.ms14-summary strong {
+  overflow: hidden;
+  color: #dbeafe;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ms14-side .netlist-pre {
+  max-height: 300px;
+}
+
+.ms14-scope-panel .scope-canvas {
+  max-height: 430px;
+}
+
+@media (max-width: 1100px) {
+  .ms14-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ms14-side {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+@media (max-width: 760px) {
+  .ms14-side {
+    display: flex;
+  }
+
+  .ms14-toolbar {
+    align-items: flex-start;
+  }
+}
